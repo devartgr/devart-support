@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+    <changelog>
+        <element>pkg_devartsupport</element>
+        <type>package</type>
+        <version>1.0.1</version>
+        <addition>
+            <item>Administrator dashboard hubs for GitHub, JED and Demo (open in a new browser tab)</item>
+            <item>Dashboard note inviting ratings on JED and a star on GitHub</item>
+            <item>SQL update marker 1.0.1.sql so Maintenance Database matches the manifest version</item>
+        </addition>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+        </change>
+        <fix>
+            <item>False One Problem schema mismatch after updating from 1.0.0 when #__schemas was 1.0.1 but sql/updates only reached 1.0.0</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install or update using the full pkg_devartsupport package only</item>
+            <item>Safe update from 1.0.0</item>
+            <item>Reinstall this rebuilt 1.0.1 ZIP if an earlier 1.0.1 build showed the schema warning</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartsupport</element>
+        <type>package</type>
+        <version>1.0.0</version>
+
+        <addition>
+            <item>First public release of the Joomla 6 ticket desk with registered-user site portal and administrator staff desk</item>
+            <item>Private attachments for portal and administrator with configurable allowed types and optional retention purge</item>
+            <item>Staff and requester email notifications with Immediate delivery or Queued Scheduler outbox</item>
+            <item>Privacy, Action Log, and task plugins packaged with the component</item>
+            <item>Fifteen packaged locales for administrator, site, and Action Log strings</item>
+        </addition>
+
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install and update only through pkg_devartsupport</item>
+            <item>Guest tickets, assignment, modules, and live chat remain out of scope</item>
+        </note>
+    </changelog>
+</changelogs>
