@@ -4,6 +4,27 @@ All notable changes to DevArt Support are documented in this file.
 
 The format is based on Keep a Changelog.
 
+## [1.0.2] - 2026-12-17
+
+Audit hardening for package updates and malformed portal request parameters. Safe update from 1.0.1.
+
+### Fixed
+
+- Packaged privacy, Action Log, and task plugins are enabled on fresh install only (intentional admin disable survives updates)
+- Portal ticket `id`, attachment ids, message limit, and list filters reject array-shaped request values instead of TypeError / 500
+- Portal login return uses an internal `index.php` / Itemid URL so Joomla 6 `Uri::isInternal()` accepts it after SEF paths like `/tickets` (no more post-login land on `/component/devartsupport/`)
+- Portal login redirect no longer queues a “please log in” notice that would still appear after a successful sign-in
+
+### Added
+
+- SQL update marker `1.0.2.sql` so Maintenance → Database matches the manifest
+
+### Notes
+
+- Requires Joomla 6.0+ and PHP 8.3.0+
+- Install and update only through `pkg_devartsupport`
+- Safe update from 1.0.1
+
 ## [1.0.1] - 2026-12-13
 
 GPL license packaging update and administrator dashboard links for GitHub, JED, and Demo. Safe update from 1.0.0.

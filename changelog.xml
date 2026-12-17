@@ -3,6 +3,26 @@
     <changelog>
         <element>pkg_devartsupport</element>
         <type>package</type>
+        <version>1.0.2</version>
+        <addition>
+            <item>SQL update marker 1.0.2.sql so Maintenance Database matches the manifest version</item>
+        </addition>
+        <fix>
+            <item>Packaged privacy, Action Log, and task plugins enable on fresh install only so intentional admin disable survives updates</item>
+            <item>Portal ticket id, attachment ids, message limit, and list filters reject array-shaped request values instead of TypeError or HTTP 500</item>
+            <item>Portal login return uses an internal index.php / Itemid URL so Joomla 6 accepts SEF portal redirects after login</item>
+            <item>Portal login redirect no longer leaves a please-log-in notice on the portal after successful sign-in</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install or update using the full pkg_devartsupport package only</item>
+            <item>Safe update from 1.0.1</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartsupport</element>
+        <type>package</type>
         <version>1.0.1</version>
         <addition>
             <item>Administrator dashboard hubs for GitHub, JED and Demo (open in a new browser tab)</item>

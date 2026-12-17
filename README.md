@@ -4,7 +4,7 @@ Professional ticket desk for Joomla 6 with a registered-user site portal and an 
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.0.1-orange)
+![Release](https://img.shields.io/badge/Version-1.0.2-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -29,6 +29,20 @@ Guest tickets, assignment, frontend modules, and live chat are out of scope for 
 
 ---
 
+## Version 1.0.2
+
+DevArt Support 1.0.2 is a small audit hardening update after 1.0.1 for Joomla 6 / PHP 8.3+. Packaged plugins stay disabled across updates when an administrator turned them off, malformed portal array parameters no longer cause HTTP 500, and portal login return after SEF works without a sticky “please log in” notice.
+
+### Version 1.0.2 Highlights
+
+- Privacy, Action Log, and task plugins enable on fresh install only
+- Portal scalar hardening for `id[]`, attachment ids, message limit, and list filters
+- Portal login return keeps SEF menu Itemid after Joomla 6 `isInternal` check
+- No sticky “please log in” notice after a successful portal sign-in
+- Safe update from 1.0.1
+
+See `CHANGELOG.md` for the full public changelog.
+
 ## Version 1.0.1
 
 DevArt Support 1.0.1 is a small update after 1.0.0 for Joomla 6 / PHP 8.3+. It ships GPL-3.0 license text with the package and adds administrator dashboard hubs for GitHub, JED, and Demo.
@@ -39,8 +53,6 @@ DevArt Support 1.0.1 is a small update after 1.0.0 for Joomla 6 / PHP 8.3+. It s
 - Short note inviting JED ratings and a GitHub star
 - Full GPL-3.0 license text in the package and every inner extension ZIP
 - Safe update from 1.0.0
-
-See `CHANGELOG.md` for the full public changelog.
 
 ---
 
@@ -151,16 +163,16 @@ Ticket content is private. Portal and authenticated responses are intended to st
 
 ## Install / Update
 
-1. Install or update `pkg_devartsupport_v1.0.1.zip` via Joomla Installer (or Joomla Update when advertised).
+1. Install or update `pkg_devartsupport_v1.0.2.zip` via Joomla Installer (or Joomla Update when advertised).
 2. Confirm Components → DevArt Support works in administrator and that a Registered portal menu item exists.
 3. Review Options (attachments, portal rate limits) and Email Settings (Immediate vs Queued).
 
 ### Package
 
 - Package: `pkg_devartsupport`
-- Version: `1.0.1`
-- SHA-256: `b0ad9bea0c6537594bda75aee04a8d86b098e5aef575181a1df2ebd17af7ac55`
-- File: `pkg_devartsupport_v1.0.1.zip`
+- Version: `1.0.2`
+- SHA-256: `9d22a95394f3c9351fbbbe897cbeecca1b929fd736b172f4480660f522ffa4e9`
+- File: `pkg_devartsupport_v1.0.2.zip`
 
 ---
 
