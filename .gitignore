@@ -1,0 +1,19 @@
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*~
+
+.idea/
+.vscode/
+.cursor/
+
+builds/*
+!builds/.gitkeep
+releases/*
+!releases/.gitkeep
+archive/*
+!archive/.gitkeep
+
+# Accidental local template dump
+τemplate-files.zip

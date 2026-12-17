@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+    <changelog>
+        <element>pkg_devartsupport</element>
+        <type>package</type>
+        <version>1.0.2</version>
+        <fix>
+            <item>Packaged privacy, Action Log, and task plugins enable on fresh install only so intentional admin disable survives updates</item>
+            <item>Portal ticket id, attachment ids, message limit, and list filters reject array-shaped request values instead of TypeError or HTTP 500</item>
+            <item>Portal login return uses an internal index.php / Itemid URL so Joomla 6 accepts SEF portal redirects after login</item>
+            <item>Portal login redirect no longer leaves a please-log-in notice on the portal after successful sign-in</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartsupport package only</item>
+            <item>Safe update from 1.0.1</item>
+            <item>Local unpublished build until public release is requested</item>
+        </note>
+    </changelog>
+</changelogs>
